@@ -1,0 +1,71 @@
+* {
+    background-color: black;
+    color: white;
+
+}
+
+/* p{
+            background-color: yellow;
+            color:red;
+        }
+#name{
+    background-color: brown;
+    color: rgb(111, 255, 0);
+}
+
+.bablu{
+    color: rgb(3, 121, 121);
+    background-color: lavender;
+}
+
+.red{
+    color: red;
+    background-color: yellow;
+}
+
+.yellow{
+    color: yellow;
+    background-color: red;
+} */
+.yellow {
+    color: #910591
+}
+
+/* h1,h2,h3{
+    font-family: 'Times New Roman', Times, serif;
+    color:#ff0000;
+    font-weight:900;
+ } */
+
+/* h1,h2,h3{
+    color:rgb(788, 255, 24);
+    font-size: 30px;
+ }
+  */
+
+h1,
+h2,
+h3 {
+    color: rgba(255, 242, 1, 1)
+}
+
+#box {
+    height: 100px;
+    width: 100px;
+    ;
+    background-color: blue;
+    /* border-radius: 100%; */
+}
+
+#ash {
+    font-family: "Kapakana", cursive;
+
+}
+
+.piyush {
+    font-weight: bolder;
+    font-size: 200px;
+}
+p{
+    text-align: center;
+}

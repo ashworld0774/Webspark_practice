@@ -1,0 +1,19 @@
+#box{
+    background-color: blue;
+    height: 400px;
+    width:400px;
+    padding: 5px;
+    margin: 50px;
+}
+#box1{
+   background-color: aquamarine;
+    height: 200px;
+    width:200px;
+    text-align: justify;
+    padding: 50px;
+    border: 5px solid black;
+    margin: 40px;
+}
+.text{
+    
+}

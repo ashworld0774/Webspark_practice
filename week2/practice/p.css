@@ -1,0 +1,20 @@
+body{
+    background-image: url('https://i.pinimg.com/736x/72/40/97/724097ba2c9f1b3e5cee209441347651.jpg');
+background-repeat: no-repeat;
+}
+p{
+    text-align: center;
+    text-decoration:overline;
+    /* text-decoration: underline; */
+    font-size: 40px;
+    text-transform:capitalize;
+    line-height: 10;
+    letter-spacing: 0.5px;
+    
+}
+div{
+    background-color: rgb(20, 245, 170);
+}
+a{
+    text-decoration: none;
+}

@@ -1,0 +1,136 @@
+body{
+    background-image: url('https://wallpaperbat.com/img/6919335-1920-x-1080-hd-wallpaper.jpg');
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+.red{
+    background-color: lightgrey;
+    height: 200px;
+    width: 200px;
+    margin: auto;
+    margin-top: 100px;   
+    margin-bottom: 100px;
+}
+.A{
+    background-color: red;
+    height: 150px;
+    width:150px;
+    display: inline-block;
+    margin-bottom: 50px;
+}
+.B{
+    background-color: blue;
+    height: 150px;
+    width:150px;
+    margin-left: 20px;
+    display: inline-block;
+    margin-bottom: 50px;
+}
+h2{
+    border: 2px solid black;
+    padding: 10px;
+    text-align: center;
+}
+.C{
+    background-color: white;
+    padding: 20px;
+    width: 300px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    border-radius:10px;
+}
+.btn-1{
+    background-color: rgb(15, 230, 15);
+    color:white;
+    padding:10px;
+    border-radius: 5px;
+}
+.btn-1:hover {
+  background-color: darkgreen;
+}
+.D{
+    background-color: deepskyblue;
+    height: 250px;
+    width: 210px;
+}
+.img{
+    height:100px;
+    width:150px;
+    padding: 30px;
+}
+h3{
+    text-align: center;  
+}
+nav{
+    background-color: #068bd3;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content:flex-end;
+}
+ul {
+    list-style-type: none;
+    display: flex;
+}
+a{
+    color: rgb(9, 2, 9);
+    text-decoration: none;
+    padding: 2px 10px;
+    display: inline-block;
+}
+a:hover{
+    background-color: deeppink;
+    color: rgb(239, 239, 239);
+    border-radius: 20px;
+}
+.F{
+    background-color: yellow;
+    width: 13vw;
+    font-size: 26px;
+    text-align: center;
+    border-radius: 50px;
+    justify-content: center;
+    padding: 10px;
+
+}
+.main{
+    background-color: bisque;
+    height: 200px;
+    width: 700px;
+}
+.box1{
+    background-color: red;
+    height: 100px;
+    width: 100px;
+    display: inline-block;
+    margin:10px;
+    margin-top: 50px;
+}
+.box2{
+    background-color: green;
+    height: 100px;
+    width: 100px;
+    display: inline-block;
+    margin:10px;
+}
+.box3{
+    background-color: blue;
+    height: 100px;
+    width: 100px;
+    display: inline-block;
+     margin:10px;
+}
+.box4{
+    background-color: yellow;
+    height: 100px;
+    width: 100px;
+    display: inline-block;
+     margin:10px;
+}
+.box5{
+    background-color: purple;
+    height: 100px;
+    width: 100px;
+    display: inline-block;
+     margin:10px;
+}
